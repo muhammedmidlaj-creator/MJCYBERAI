@@ -1,6 +1,6 @@
 import express from 'express';
-import { query, one, num } from './db.js';
-import { config } from './config.js';
+import { query, one, num } from '../db.js';
+import { config } from '../config.js';
 import {
   hashPassword,
   verifyPassword,
@@ -8,7 +8,7 @@ import {
   sha256,
   isValidEmail,
   passwordProblem,
-} from './security.js';
+} from '../security.js';
 import {
   asyncH,
   HttpError,
@@ -19,9 +19,9 @@ import {
   requireAuth,
   audit,
   originGuard,
-} from './middleware.js';
-import { sendEmail, verificationEmail, resetEmail, emailConfigured } from './email.js';
-import { publicSystemStatus } from './settings.js';
+} from '../middleware.js';
+import { sendEmail, verificationEmail, resetEmail, emailConfigured } from '../email.js';
+import { publicSystemStatus } from '../settings.js';
 
 const router = express.Router();
 
