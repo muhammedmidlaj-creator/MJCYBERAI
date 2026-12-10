@@ -1,0 +1,19 @@
+{
+  "name": "mj-cyber-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MJ CYBER AI - Your Intelligent Cybersecurity Assistant. Bilingual AI cybersecurity assistant and learning platform.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "migrate": "node server/migrate.js",
+    "test": "node --test server/tests/",
+    "typecheck": "tsc -p client/tsconfig.json --noEmit"
+  }
+}
